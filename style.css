@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.secret-text {
+  font-size: 24px;
+  color: #333333;
+  animation:_______; /* Fill in the duration and loop type */
+}
+
+/* Define the fadeInOut animation */
+@keyframes fadeInOut {
+  0%, 100% {
+    opacity: _______; /* Fill in starting and ending opacity */
+  }
+  50% {
+    opacity: _______; /* Fill in opacity for full visibility */
+  }
+}
